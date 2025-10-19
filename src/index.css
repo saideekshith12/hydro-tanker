@@ -1,0 +1,230 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: fit-content;
+  width: 100%;
+
+  margin: 0;
+  padding: 0;
+  
+}
+
+.drop {
+  height: 100px;
+  width: 80px;
+  border-radius: 50%;
+  margin: 0; 
+  
+}
+
+.hydra {
+  font-weight: bold;       /* Make the text bold */
+  font-size: 2rem;         /* Adjust size as needed */
+  color: #000;             /* Black text (or any color you like) */
+  display: inline-block;
+     /* Allows x/scale animation to work properly */
+}
+
+.hydra span {
+  color: #0077ff;
+}
+.book{
+  margin-left: 700px;
+  padding: 10px 20px;
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: large;
+  font-weight: bold;
+  opacity: 0;
+}
+.Main{
+  display: flex;
+  background-color: #2d6491;
+  color: white;
+  justify-content: space-around;
+  font-size: 25px;
+  box-sizing: border-box;
+  padding-bottom: 10px;
+  
+}
+.tanker{
+  
+  width: 600px;
+  opacity: 0;
+}
+.booktanker{
+  padding: 10px 20px;
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: large;
+  font-weight: bold;
+}
+.service{
+  opacity: 0;
+  
+}
+.hyderbad{
+  font-size: 28px;
+
+}
+.main h1{
+  opacity: 0;
+}
+.services{
+  display: flex;
+  justify-content: space-around;
+  font-size: 20px;
+  margin-bottom: 10px;
+  opacity: 0;
+  
+}
+.home{
+  margin-left: 85px;
+  color: blue;
+  font-size: 40px;
+
+}
+.each{
+  background-color: #87b2e4;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.homes{
+  margin-left: 95px;
+  color: blue;
+  font-size: 40px;
+
+}
+.homess{
+  margin-left: 95px;
+  color: blue;
+  font-size: 40px;
+  
+}
+.works{
+  opacity: 0;
+  margin-top: 40px;
+}
+.to{
+  margin-left: 45px;
+}
+.business{
+  margin-left: 70px;
+}
+.industrial {
+  margin-left: 60px;
+}
+.water{
+  margin-left: 19px;
+}
+.how_it_works{
+  display: flex;
+  justify-content: space-around;
+  font-size: 20px;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+.workflow{
+  border:2px solid black;
+  padding: 20px;
+}
+.forumbee{
+  color: blue;
+  font-size: 40px;
+  margin-left: 50px;
+}
+.calender{
+  color: blue;
+  font-size: 40px;
+  margin-left: 65px;
+}
+.shipping{
+  color: blue;
+  font-size: 40px;
+  margin-left: 65px;
+}
+.forum{
+  margin-left: 30px;
+}
+.schedule{
+  margin-left: 45px;
+}
+.delivery{
+  margin-left: 50px;
+}
+.pay{
+  margin-left: 50px;
+}
+.eachs{
+  background-color: #87b2e4;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  
+}
+.eachess{
+  background-color: #87b2e4;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  
+}
+.how_it_works{
+  opacity: 0;
+}
+.carrier{
+  display: flex;
+  opacity: 0;
+  
+}
+.about_us{
+  font-size: 50px;
+}
+.hydrotanker{
+  font-size: 30px;
+}
+.Us{
+  margin-left: 100px;
+}
+.placeholder{
+  margin-left: 100px;
+  margin-top: 100px;
+}
+.books{
+  padding: 10px 20px;
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: large;
+  font-weight: bold;
+}
+input{
+  padding: 10px;
+  font-size: large;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+input:focus {
+  outline: none;
+  border-color: #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.5);
+}
